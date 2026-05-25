@@ -1,0 +1,48 @@
+<div class="home-content">
+
+    <h2>Добавить задачу</h2>
+
+    <form id="task-form">
+
+        <input
+            type="text"
+            id="task-input"
+            placeholder="Введите задачу"
+            required
+        >
+
+        <button type="submit">
+            Добавить
+        </button>
+
+    </form>
+
+    <form
+        id="reminder-form"
+        style="margin-top: 20px;"
+    >
+
+        <input
+            type="text"
+            id="reminder-text"
+            placeholder="Текст напоминания"
+            required
+        >
+
+        <input
+            type="datetime-local"
+            id="reminder-time"
+            required
+        >
+
+        <button type="submit">
+            Добавить напоминание
+        </button>
+
+    </form>
+
+    <h2>Список задач</h2>
+
+    <ul id="task-list"></ul>
+
+</div>

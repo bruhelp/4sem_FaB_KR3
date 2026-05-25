@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Список задач</title>
+
+    <link rel="manifest" href="/manifest.json">
+
+    <meta
+        name="mobile-web-app-capable"
+        content="yes"
+    >
+
+    <meta
+        name="theme-color"
+        content="#4a90e2"
+    >
+
+    <link
+        rel="icon"
+        type="image/png"
+        sizes="32x32"
+        href="/icons/favicon-32x32.png"
+    >
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>Список задач</h1>
+
+        <nav>
+
+            <button id="home-btn">
+                Главная
+            </button>
+
+            <button id="about-btn">
+                О нас
+            </button>
+
+        </nav>
+
+    </header>
+
+    <main id="app-content"></main>
+
+    <footer>
+
+        <button id="enable-push">
+            Включить уведомления
+        </button>
+
+        <button
+            id="disable-push"
+            style="display:none;"
+        >
+            Отключить уведомления
+        </button>
+
+    </footer>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="app.js"></script>
+
+</body>
+</html>
